@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Dollar Bank — Secure. Global. Elite.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+  <!-- ══════════════════════════════════════════
+       SPLASH SCREEN — Vault Door Animation
+  ══════════════════════════════════════════ -->
+  <div id="splash-screen">
+    <div class="vault-container">
+      <div class="vault-door">
+        <div class="vault-ring vault-ring-1"></div>
+        <div class="vault-ring vault-ring-2"></div>
+        <div class="vault-ring vault-ring-3"></div>
+        <div class="vault-bolts">
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="vault-handle">
+          <div class="vault-handle-bar"></div>
+        </div>
+        <div class="vault-center-logo">
+          <div class="vault-logo-text">GDB</div>
+        </div>
+      </div>
+      <div class="vault-frame"></div>
+    </div>
+    <div class="splash-brand">GLOBAL DOLLAR BANK</div>
+    <div class="splash-tagline">Initializing Secure Vault...</div>
+    <div class="splash-progress"><div class="splash-progress-bar"></div></div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">🏦</span>
+        <span class="logo-text">GLOBAL <span class="gold">DOLLAR</span> BANK</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#cards">Cards</a></li>
+        <li><a href="#p2p">P2P</a></li>
+        <li><a href="#wealth">AI Wealth</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#founder">About</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#onboarding" class="btn btn-outline">Sign In</a>
+        <a href="#onboarding" class="btn btn-gold">Open Account</a>
+      </div>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span> GLOBAL SECURE ASSETS — 100% PRINCIPAL PROTECTED
+      </div>
+      <h1 class="hero-title">
+        The <span class="gold">Elite</span> Digital Bank<br/>
+        Built for a <span class="green">Borderless</span> World
+      </h1>
+      <p class="hero-sub">
+        Instant US/UK virtual accounts. Free virtual cards. Zero-fee deposits from PayPal, Stripe,
+        Upwork & Fiverr. AI-powered wealth growth — all secured behind military-grade encryption.
+      </p>
+      <div class="hero-actions">
+        <a href="#onboarding" class="btn btn-gold btn-lg">
+          <span>Open Free Account</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#features" class="btn btn-ghost btn-lg">Explore Features</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="250000">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Global Users</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="180">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Countries Served</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-prefix">$</span><span class="stat-num" data-target="2400000000">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Assets Protected</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="99">0</span><span class="stat-unit">.9%</span>
+          <span class="stat-label">Uptime Guarantee</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-card-mockup">
+      <div class="card-3d">
+        <div class="card-front">
+          <div class="card-chip"></div>
+          <div class="card-logo-small">GDB</div>
+          <div class="card-number">•••• •••• •••• 8421</div>
+          <div class="card-holder">GLOBAL DOLLAR BANK</div>
+          <div class="card-network">VISA</div>
+          <div class="card-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       TRUST TELEMETRY TICKER
+  ══════════════════════════════════════════ -->
+  <div class="trust-ticker">
+    <div class="ticker-inner">
+      <span>🔒 FDIC-Equivalent Protection</span>
+      <span>⚡ Instant ACH/Wire Transfers</span>
+      <span>🌍 180+ Countries</span>
+      <span>🛡️ Military-Grade AES-256 Encryption</span>
+      <span>🤖 AI-Powered Wealth Engine — ACTIVE</span>
+      <span>💳 Free Virtual Card on KYC Approval</span>
+      <span>📱 bKash & Nagad Cash-Out Available</span>
+      <span>🔒 FDIC-Equivalent Protection</span>
+      <span>⚡ Instant ACH/Wire Transfers</span>
+      <span>🌍 180+ Countries</span>
+      <span>🛡️ Military-Grade AES-256 Encryption</span>
+      <span>🤖 AI-Powered Wealth Engine — ACTIVE</span>
+      <span>💳 Free Virtual Card on KYC Approval</span>
+      <span>📱 bKash & Nagad Cash-Out Available</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       FEATURES SECTION
+  ══════════════════════════════════════════ -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Core Platform</div>
+        <h2 class="section-title">Everything you need.<br/><span class="gold">Nothing you don't.</span></h2>
+        <p class="section-sub">A fully regulated digital bank built for freelancers, merchants, and global citizens.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card glass" data-delay="0">
+          <div class="feature-icon">🇺🇸</div>
+          <h3>US/UK Virtual Accounts</h3>
+          <p>Instantly receive a unique US Routing + Account Number (ACH/Wire) and UK sort code upon KYC approval. Pull payments directly from PayPal, Stripe, Upwork, and Fiverr.</p>
+          <div class="feature-tag">0% Deposit Fee</div>
+        </div>
+        <div class="feature-card glass" data-delay="100">
+          <div class="feature-icon">🤖</div>
+          <h3>Automated KYC Ledger</h3>
+          <p>AI-driven instant KYC with real-time National ID / Passport OCR and live facial biometric matching. No human delays — 100% digital onboarding in under 3 minutes.</p>
+          <div class="feature-tag">AI-Powered</div>
+        </div>
+        <div class="feature-card glass" data-delay="200">
+          <div class="feature-icon">🔗</div>
+          <h3>Viral Referral Engine</h3>
+          <p>Every user gets a unique trackable referral link. Earn $1.00 USD per referred user — auto-released to your spendable wallet upon their KYC completion. Cash out at $10.00.</p>
+          <div class="feature-tag">TikTok Model</div>
+        </div>
+        <div class="feature-card glass" data-delay="300">
+          <div class="feature-icon">🛡️</div>
+          <h3>Zero-Loss Architecture</h3>
+          <p>Your principal is 100% protected at all times. AI routes idle funds into US Treasury Bonds and regulated instruments. Balance can grow, never shrink.</p>
+          <div class="feature-tag">Principal Protected</div>
+        </div>
+        <div class="feature-card glass" data-delay="400">
+          <div class="feature-icon">📱</div>
+          <h3>bKash / Nagad Cash-Out</h3>
+          <p>Minimum $10.00 threshold. Once reached, funds are instantly routed to your local mobile wallet via our automated P2P settlement network.</p>
+          <div class="feature-tag">Instant Payout</div>
+        </div>
+        <div class="feature-card glass" data-delay="500">
+          <div class="feature-icon">🌐</div>
+          <h3>Global Spending Power</h3>
+          <p>Spend worldwide on Facebook Ads, TikTok Ads, Amazon, and any Visa-accepting merchant. 1.5%–2.0% transparent processing margin — no hidden fees.</p>
+          <div class="feature-tag">Visa Network</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       CARDS SECTION
+  ══════════════════════════════════════════ -->
+  <section id="cards" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Card Engine</div>
+        <h2 class="section-title">Cards built for the <span class="gold">global elite.</span></h2>
+        <p class="section-sub">From free digital access to premium stainless steel — your card, your status.</p>
+      </div>
+      <div class="cards-showcase">
+        <!-- Free Virtual Card -->
+        <div class="card-tier glass">
+          <div class="card-tier-badge free">FREE</div>
+          <div class="virtual-card vc-free">
+            <div class="vc-chip"></div>
+            <div class="vc-logo">GDB</div>
+            <div class="vc-number">•••• •••• •••• ****</div>
+            <div class="vc-label">1ST VIRTUAL CARD</div>
+            <div class="vc-network">VISA</div>
+          </div>
+          <h3>Virtual Card</h3>
+          <div class="card-price"><span class="price-amount">$0</span> <span class="price-note">— Completely Free</span></div>
+          <ul class="card-perks">
+            <li>✅ Instant issue on KYC approval</li>
+            <li>✅ No activation or monthly fees</li>
+            <li>✅ Full Visa online spending power</li>
+            <li>✅ Works on all global platforms</li>
+            <li>✅ Reload from US bank account</li>
+          </ul>
+          <a href="#onboarding" class="btn btn-gold">Get Free Card</a>
+        </div>
+        <!-- Extra Virtual Card -->
+        <div class="card-tier glass card-tier-featured">
+          <div class="card-tier-badge extra">POPULAR</div>
+          <div class="virtual-card vc-extra">
+            <div class="vc-chip"></div>
+            <div class="vc-logo">GDB</div>
+            <div class="vc-number">•••• •••• •••• ****</div>
+            <div class="vc-label">EXTRA VIRTUAL CARD</div>
+            <div class="vc-network">VISA</div>
+          </div>
+          <h3>Additional Virtual Card</h3>
+          <div class="card-price"><span class="price-amount">$6.99</span> <span class="price-note">per card</span></div>
+          <ul class="card-perks">
+            <li>✅ Dedicated ad spend accounts</li>
+            <li>✅ Separate spending budgets</li>
+            <li>✅ Instant issuance</li>
+            <li>✅ Unique card number per card</li>
+            <li>✅ Multi-account management</li>
+          </ul>
+          <a href="#onboarding" class="btn btn-gold">Order Now — $6.99</a>
+        </div>
+        <!-- Metal Physical Card -->
+        <div class="card-tier glass">
+          <div class="card-tier-badge metal">ELITE</div>
+          <div class="virtual-card vc-metal">
+            <div class="vc-chip metal-chip"></div>
+            <div class="vc-logo metal-logo">GDB</div>
+            <div class="vc-number">•••• •••• •••• ****</div>
+            <div class="vc-label">PREMIUM METAL CARD</div>
+            <div class="vc-network metal-network">VISA</div>
+            <div class="metal-sheen"></div>
+          </div>
+          <h3>Premium Metal Card</h3>
+          <div class="card-price"><span class="price-amount">$34.99</span> <span class="price-note">+ shipping</span></div>
+          <ul class="card-perks">
+            <li>🏅 Stainless Steel / Matte Black alloy</li>
+            <li>🏅 Laser-engraved name & details</li>
+            <li>🏅 Contactless NFC enabled</li>
+            <li>🏅 International DHL/FedEx delivery</li>
+            <li>🏅 Elite badge on your profile</li>
+          </ul>
+          <a href="#onboarding" class="btn btn-metal">Order Metal Card</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       ONBOARDING / REFERRAL SECTION
+  ══════════════════════════════════════════ -->
+  <section id="onboarding" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Viral Growth Engine</div>
+        <h2 class="section-title">Earn while you <span class="green">grow.</span></h2>
+      </div>
+      <div class="referral-flow">
+        <div class="flow-step glass">
+          <div class="flow-num">01</div>
+          <div class="flow-icon">📋</div>
+          <h4>Register &amp; KYC</h4>
+          <p>Sign up in minutes. Complete AI-powered KYC with your National ID or Passport + live selfie.</p>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step glass">
+          <div class="flow-num">02</div>
+          <div class="flow-icon">🔗</div>
+          <h4>Get Your Link</h4>
+          <p>Receive your unique trackable referral link and invite code instantly after KYC approval.</p>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step glass">
+          <div class="flow-num">03</div>
+          <div class="flow-icon">💰</div>
+          <h4>Earn $1.00 Per Referral</h4>
+          <p>$1.00 USD credited to Pending Wallet per sign-up. Auto-unlocks to Spendable Wallet on their KYC completion.</p>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step glass">
+          <div class="flow-num">04</div>
+          <div class="flow-icon">📱</div>
+          <h4>Cash Out at $10.00</h4>
+          <p>Hit $10.00 threshold? Instantly withdraw to bKash or Nagad via our automated P2P settlement network.</p>
+        </div>
+      </div>
+      <div class="referral-cta">
+        <a href="#" class="btn btn-gold btn-lg">Start Earning Now — It's Free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       P2P MERCHANT SECTION
+  ══════════════════════════════════════════ -->
+  <section id="p2p" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">P2P Marketplace</div>
+        <h2 class="section-title">The <span class="gold">Scam-Free</span> P2P Trading Vault</h2>
+        <p class="section-sub">Escrow-locked collateral ensures every trade is fully protected. Zero fraud. Zero disputes.</p>
+      </div>
+      <div class="p2p-grid">
+        <div class="p2p-card glass">
+          <div class="p2p-tier-badge">Standard Merchant</div>
+          <div class="p2p-icon">🔒</div>
+          <h3>Verified Merchant Tier</h3>
+          <div class="p2p-deposit">$1,000 USD<span>Security Deposit</span></div>
+          <ul class="p2p-perks">
+            <li>Post buy/sell orders for bKash/Nagad/Rocket</li>
+            <li>Advanced KYC required</li>
+            <li>Deposit locked until 500 dispute-free trades</li>
+            <li>Deposit auto-released at milestone</li>
+            <li>0.5% commission on each trade</li>
+          </ul>
+          <div class="p2p-milestone">
+            <div class="milestone-label">Unlock at 500 Trades</div>
+            <div class="milestone-bar"><div class="milestone-fill" style="width:0%"></div></div>
+          </div>
+        </div>
+        <div class="p2p-card glass p2p-featured">
+          <div class="p2p-tier-badge elite">⭐ Official Blue Badge</div>
+          <div class="p2p-icon">💎</div>
+          <h3>Elite Verified Merchant</h3>
+          <div class="p2p-deposit">$5,000 USD<span>Platform Lock-In</span></div>
+          <ul class="p2p-perks">
+            <li>🔵 Official Verified Blue Badge on profile</li>
+            <li>Algorithmic priority placement</li>
+            <li>Top visibility in P2P index</li>
+            <li>Elite trust status — instant credibility</li>
+            <li>Earn passive AI yield on locked funds (70%)</li>
+            <li>Dedicated account manager</li>
+          </ul>
+          <div class="p2p-badge-display">
+            <span class="blue-badge">✓ VERIFIED</span>
+          </div>
+        </div>
+        <div class="p2p-info glass">
+          <h3>How Escrow Works</h3>
+          <div class="escrow-step"><span class="escrow-num">1</span><p>Buyer places order → funds locked in escrow vault</p></div>
+          <div class="escrow-step"><span class="escrow-num">2</span><p>Merchant confirms payment received → AI validates</p></div>
+          <div class="escrow-step"><span class="escrow-num">3</span><p>Funds released automatically → 0.5% fee deducted</p></div>
+          <div class="escrow-step"><span class="escrow-num">4</span><p>Dispute? AI arbitration with full audit trail</p></div>
+          <div class="escrow-guarantee">🛡️ 100% Scam-Free Guarantee</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       AI WEALTH ENGINE SECTION
+  ══════════════════════════════════════════ -->
+  <section id="wealth" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">AI Autopilot</div>
+        <h2 class="section-title">Your money works.<br/><span class="green">Even when you sleep.</span></h2>
+        <p class="section-sub">AI routes idle balances into US Treasury Bonds and regulated instruments. Principal never decreases.</p>
+      </div>
+      <div class="wealth-layout">
+        <div class="wealth-chart-box glass">
+          <div class="wealth-chart-title">Live Yield Distribution</div>
+          <div class="donut-chart">
+            <svg viewBox="0 0 200 200" class="donut-svg">
+              <circle class="donut-bg" cx="100" cy="100" r="80" />
+              <circle class="donut-user" cx="100" cy="100" r="80" stroke-dasharray="351.86 502.65" stroke-dashoffset="125.66" />
+              <circle class="donut-bank" cx="100" cy="100" r="80" stroke-dasharray="150.8 502.65" stroke-dashoffset="-226.2" />
+            </svg>
+            <div class="donut-center">
+              <span class="donut-pct">70%</span>
+              <span class="donut-label">To You</span>
+            </div>
+          </div>
+          <div class="donut-legend">
+            <div class="legend-item"><span class="legend-dot green-dot"></span>70% — User Yield Credit</div>
+            <div class="legend-item"><span class="legend-dot gold-dot"></span>30% — AI Management Fee (Bank)</div>
+          </div>
+        </div>
+        <div class="wealth-features">
+          <div class="wealth-feat glass">
+            <div class="wf-icon">📈</div>
+            <div class="wf-body">
+              <h4>US Treasury Bond Allocation</h4>
+              <p>All idle funds and merchant escrow pools are automatically invested into highly regulated, government-backed instruments.</p>
+            </div>
+          </div>
+          <div class="wealth-feat glass">
+            <div class="wf-icon">🔒</div>
+            <div class="wf-body">
+              <h4>Zero-Loss Principal Protection</h4>
+              <p>If market yields dip, growth pauses. Your principal amount can never, under any circumstance, decrease.</p>
+            </div>
+          </div>
+          <div class="wealth-feat glass">
+            <div class="wf-icon">⚡</div>
+            <div class="wf-body">
+              <h4>Automated 70/30 Split</h4>
+              <p>70% of generated yield flows directly into your wallet as passive income. 30% kept by the bank as the AI management fee.</p>
+            </div>
+          </div>
+          <div class="wealth-feat glass">
+            <div class="wf-icon">💹</div>
+            <div class="wf-body">
+              <h4>Even Locked Funds Earn</h4>
+              <p>Merchant security deposits and escrow collateral are included in the yield pool — you earn passive income even on locked capital.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       MONETIZATION / PRICING SECTION
+  ══════════════════════════════════════════ -->
+  <section id="pricing" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Revenue Matrix</div>
+        <h2 class="section-title">Transparent <span class="gold">Pricing.</span><br/>Maximum Value.</h2>
+      </div>
+      <div class="pricing-plans">
+        <div class="plan glass">
+          <div class="plan-name">🟢 Green Tier</div>
+          <div class="plan-price">$0<span>/mo</span></div>
+          <ul class="plan-perks">
+            <li>✅ 1 Free Virtual Card</li>
+            <li>✅ US/UK Account (ACH/Wire)</li>
+            <li>✅ Referral Engine Access</li>
+            <li>✅ AI Yield on Balance</li>
+            <li>✅ P2P Trading Access</li>
+            <li>✅ bKash/Nagad Cashout</li>
+          </ul>
+          <a href="#" class="btn btn-outline">Get Started Free</a>
+        </div>
+        <div class="plan glass plan-popular">
+          <div class="plan-popular-badge">Most Popular</div>
+          <div class="plan-name">⚪ Silver Tier</div>
+          <div class="plan-price">$9.99<span>/mo</span></div>
+          <ul class="plan-perks">
+            <li>✅ Everything in Green</li>
+            <li>✅ 3 Virtual Cards Included</li>
+            <li>✅ Priority P2P Listing</li>
+            <li>✅ Enhanced Yield Rate</li>
+            <li>✅ 24/7 Live Chat Support</li>
+            <li>✅ Advanced Analytics Dashboard</li>
+          </ul>
+          <a href="#" class="btn btn-gold">Start Silver — $9.99/mo</a>
+        </div>
+        <div class="plan glass">
+          <div class="plan-name">🏆 Golden Elite</div>
+          <div class="plan-price">$29.99<span>/mo</span></div>
+          <ul class="plan-perks">
+            <li>🏅 Everything in Silver</li>
+            <li>🏅 Unlimited Virtual Cards</li>
+            <li>🏅 1 Free Metal Card / year</li>
+            <li>🏅 Official Verified Badge</li>
+            <li>🏅 Dedicated Account Manager</li>
+            <li>🏅 Maximum AI Yield Priority</li>
+          </ul>
+          <a href="#" class="btn btn-metal">Go Golden Elite</a>
+        </div>
+      </div>
+      <div class="fee-matrix">
+        <h3 class="fee-title">Platform Fee Schedule</h3>
+        <div class="fee-grid">
+          <div class="fee-item glass"><span class="fee-icon">🔄</span><span class="fee-name">Deposit Fee</span><span class="fee-val green">0%</span></div>
+          <div class="fee-item glass"><span class="fee-icon">💳</span><span class="fee-name">Card Load (External)</span><span class="fee-val gold">1%</span></div>
+          <div class="fee-item glass"><span class="fee-icon">🌐</span><span class="fee-name">Cross-Border Spending</span><span class="fee-val gold">1.5–2%</span></div>
+          <div class="fee-item glass"><span class="fee-icon">🤝</span><span class="fee-name">P2P Trade Commission</span><span class="fee-val gold">0.5%</span></div>
+          <div class="fee-item glass"><span class="fee-icon">🤖</span><span class="fee-name">AI Management Fee</span><span class="fee-val gold">30% of yield</span></div>
+          <div class="fee-item glass"><span class="fee-icon">📦</span><span class="fee-name">Metal Card Shipping</span><span class="fee-val">Dynamic DHL/FedEx</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOUNDER SECTION
+  ══════════════════════════════════════════ -->
+  <section id="founder" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Executive Corner</div>
+        <h2 class="section-title">The Visionary <span class="gold">Behind the Bank</span></h2>
+      </div>
+      <div class="founder-layout">
+        <div class="founder-card glass">
+          <div class="founder-photo-wrap">
+            <div class="founder-photo-placeholder">
+              <div class="founder-initials">ML</div>
+              <div class="founder-photo-ring"></div>
+            </div>
+            <div class="founder-verified-badge">✓ VERIFIED EXECUTIVE</div>
+          </div>
+          <div class="founder-info">
+            <h2 class="founder-name">Md. Limon Miah</h2>
+            <div class="founder-title">CEO &amp; Founder</div>
+            <div class="founder-company">GLOBAL DOLLAR BANK</div>
+            <p class="founder-bio">
+              A visionary fintech architect with a mission to democratize global banking for emerging market citizens.
+              Building the bridge between the unbanked and the global digital economy — one verified account at a time.
+            </p>
+            <div class="founder-credentials">
+              <div class="credential"><span>🎯</span> Global Banking Strategist</div>
+              <div class="credential"><span>🌍</span> 180+ Country Operations</div>
+              <div class="credential"><span>🔒</span> Regulated EMI/BaaS Expert</div>
+              <div class="credential"><span>💡</span> Fintech Innovation Leader</div>
+            </div>
+            <div class="founder-social">
+              <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+              <a href="#" class="social-btn" aria-label="Twitter">𝕏</a>
+              <a href="#" class="social-btn" aria-label="Email">✉</a>
+            </div>
+          </div>
+        </div>
+        <div class="founder-quote glass">
+          <div class="quote-mark">"</div>
+          <p>Every person on this planet deserves access to a world-class bank — not just those born in the right country. Global Dollar Bank exists to make that right a reality.</p>
+          <div class="quote-author">— Md. Limon Miah, CEO &amp; Founder</div>
+          <div class="quote-decoration"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       STYLE GUIDE SECTION
+  ══════════════════════════════════════════ -->
+  <section id="styleguide" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Design System</div>
+        <h2 class="section-title">Brand <span class="gold">Style Guide</span></h2>
+        <p class="section-sub">Complete design system specifications for all production deliverables.</p>
+      </div>
+      <div class="sg-grid">
+        <!-- Color Guide -->
+        <div class="sg-card glass">
+          <h3>🎨 Color Palette</h3>
+          <div class="color-swatches">
+            <div class="swatch" style="--c:#0a0a0f"><span class="swatch-label">#0A0A0F<br/>Deep Black</span></div>
+            <div class="swatch" style="--c:#111118"><span class="swatch-label">#111118<br/>Surface Dark</span></div>
+            <div class="swatch" style="--c:#1a1a2e"><span class="swatch-label">#1A1A2E<br/>Card Base</span></div>
+            <div class="swatch" style="--c:#c9a84c"><span class="swatch-label">#C9A84C<br/>Cyber Gold</span></div>
+            <div class="swatch" style="--c:#ffd700"><span class="swatch-label">#FFD700<br/>Gold Accent</span></div>
+            <div class="swatch" style="--c:#00ff88"><span class="swatch-label">#00FF88<br/>Neon Green</span></div>
+            <div class="swatch" style="--c:#00c96a"><span class="swatch-label">#00C96A<br/>Deep Green</span></div>
+            <div class="swatch" style="--c:#1e90ff"><span class="swatch-label">#1E90FF<br/>Trust Blue</span></div>
+          </div>
+          <div class="sg-note">All colors specified in HEX, RGB, and CMYK for print/digital use.</div>
+        </div>
+        <!-- Typography -->
+        <div class="sg-card glass">
+          <h3>🔤 Typography</h3>
+          <div class="type-specimen">
+            <div class="type-row" style="font-family:'Rajdhani',sans-serif;font-size:2rem;font-weight:700">Rajdhani Bold — Headings</div>
+            <div class="type-row" style="font-family:'Inter',sans-serif;font-size:1rem;font-weight:400">Inter Regular — Body Text</div>
+            <div class="type-row" style="font-family:'Inter',sans-serif;font-size:0.875rem;font-weight:600;letter-spacing:0.1em">INTER SEMIBOLD — Labels &amp; Tags</div>
+          </div>
+         
+        </div>
+        <!-- Component Sizes -->
+        <div class="sg-card glass">
+          <h3>📐 Component Specs</h3>
+          <div class="spec-table">
+            <div class="spec-row"><span>Button Height (LG)</span><span class="spec-val">52px</span></div>
+            <div class="spec-row"><span>Button Height (MD)</span><span class="spec-val">44px</span></div>
+            <div class="spec-row"><span>Border Radius (Cards)</span><span class="spec-val">16px</span></div>
+            <div class="spec-row"><span>Border Radius (Buttons)</span><span class="spec-val">8px</span></div>
+            <div class="spec-row"><span>Nav Height</span><span class="spec-val">72px</span></div>
+            <div class="spec-row"><span>Container Max-Width</span><span class="spec-val">1280px</span></div>
+            <div class="spec-row"><span>Section Padding</span><span class="spec-val">80px 0</span></div>
+            <div class="spec-row"><span>Grid Gap</span><span class="spec-val">24px</span></div>
+            <div class="spec-row"><span>Glassmorphism Blur</span><span class="spec-val">20px backdrop</span></div>
+            <div class="spec-row"><span>Card Border</span><span class="spec-val">1px rgba(gold,0.15)</span></div>
+          </div>
+        </div>
+        <!-- Deliverables -->
+        <div class="sg-card glass">
+          <h3>📦 Required Deliverables</h3>
+          <ul class="deliverables-list">
+            <li><span class="dl-icon">🎨</span>Figma / Adobe XD source files (all layers)</li>
+            <li><span class="dl-icon">✏️</span>Vector logos &amp; icons (AI, EPS, SVG)</li>
+            <li><span class="dl-icon">🖨️</span>Print assets — High-res PDF (CMYK mode)</li>
+            <li><span class="dl-icon">🖼️</span>Asset library — PNG/WebP icon set</li>
+            <li><span class="dl-icon">🔤</span>All font files or Google Font links</li>
+            <li><span class="dl-icon">📱</span>Clickable Figma prototype (user flow)</li>
+            <li><span class="dl-icon">🎨</span>Full color guide (HEX, RGB, CMYK)</li>
+            <li><span class="dl-icon">📋</span>Style guide doc (buttons, sizes, responsive)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-icon">🏦</span>
+            <span class="logo-text">GLOBAL <span class="gold">DOLLAR</span> BANK</span>
+          </div>
+          <p class="footer-tagline">Secure. Global. Elite.<br/>Your bank. Your rules. Your world.</p>
+          <div class="footer-trust">
+            <span>🔒 AES-256 Encrypted</span>
+            <span>🛡️ Principal Protected</span>
+            <span>🌐 180+ Countries</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="#cards">Virtual Cards</a></li>
+              <li><a href="#cards">Metal Card</a></li>
+              <li><a href="#features">US/UK Account</a></li>
+              <li><a href="#p2p">P2P Marketplace</a></li>
+              <li><a href="#wealth">AI Wealth Engine</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Platform</h4>
+            <ul>
+              <li><a href="#onboarding">Sign Up</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#styleguide">Style Guide</a></li>
+              <li><a href="#">Mobile App (iOS)</a></li>
+              <li><a href="#">Mobile App (Android)</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#founder">About CEO</a></li>
+              <li><a href="#">Compliance</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Global Dollar Bank. Developer FX_Arafat</p>
+        <p class="footer-disclaimer">Global Dollar Bank operates under USA/UK digital banking rails. All deposits are principal-protected. Past yield performance does not guarantee future returns.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Security Telemetry Widget (floating) -->
+  <div class="security-widget" id="secWidget">
+    <div class="sw-dot"></div>
+    <span>GLOBAL SECURE ASSETS — 100% PRINCIPAL PROTECTED</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
